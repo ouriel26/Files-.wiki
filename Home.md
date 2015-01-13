@@ -1,0 +1,1 @@
+`memset(&my_rect, '\0', sizeof(my_rect));`
